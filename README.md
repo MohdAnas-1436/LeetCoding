@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/MohdAnas-1436/LeetCoding/tree/master/0002-add-two-numbers) |
 | [0096-unique-binary-search-trees](https://github.com/MohdAnas-1436/LeetCoding/tree/master/0096-unique-binary-search-trees) |
+| [1201-ugly-number-iii](https://github.com/MohdAnas-1436/LeetCoding/tree/master/1201-ugly-number-iii) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/MohdAnas-1436/LeetCoding/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/MohdAnas-1436/LeetCoding/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 ## Recursion
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/MohdAnas-1436/LeetCoding/tree/master/1201-ugly-number-iii) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/MohdAnas-1436/LeetCoding/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [3488-closest-equal-element-queries](https://github.com/MohdAnas-1436/LeetCoding/tree/master/3488-closest-equal-element-queries) |
 | [3661-maximum-walls-destroyed-by-robots](https://github.com/MohdAnas-1436/LeetCoding/tree/master/3661-maximum-walls-destroyed-by-robots) |
@@ -194,4 +196,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0180-consecutive-numbers](https://github.com/MohdAnas-1436/LeetCoding/tree/master/0180-consecutive-numbers) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/MohdAnas-1436/LeetCoding/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/MohdAnas-1436/LeetCoding/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/MohdAnas-1436/LeetCoding/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/MohdAnas-1436/LeetCoding/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/MohdAnas-1436/LeetCoding/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/MohdAnas-1436/LeetCoding/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
